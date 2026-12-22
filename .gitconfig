@@ -1,0 +1,14 @@
+[user]
+	name = Eliott Wattelier
+	email = eliott.wattelier@nyll.tech
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gitlab.com"]
+	helper = 
+	helper = !/usr/bin/glab auth git-credential
+[init]
+	defaultBranch = main
